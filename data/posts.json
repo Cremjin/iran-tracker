@@ -72,7 +72,7 @@
  "clusters": [
   {
    "label": "Victory Counter",
-   "description": "Iran's navy and air force are \"gone\" on Mar 17, Apr 12, Jun 19, Jun 21, Aug 12 and Aug 19. The war is \"WON\" on Mar 20; Iran is dead on Mar 22 and again on Aug 31; the war will be won \"when we WIN\" on Sep 7.",
+   "description": "Iran's navy and air force are \"gone\" on Mar 17, Apr 12, Jun 19, Jun 21, Aug 12 and Aug 19. The war is \"WON\" on Mar 20; Iran is dead on Mar 22 and again on Aug 31; the war will be won \"when we WIN\" on Sep 7; it is \"in the process of winning\" on Dec 9.",
    "posts": [
     6,
     9,
@@ -88,7 +88,8 @@
     171,
     182,
     183,
-    188
+    188,
+    193
    ]
   },
   {
@@ -2480,6 +2481,20 @@
    "analysis": "",
    "contradicts": [],
    "contradictionReason": ""
+  },
+  {
+   "id": 193,
+   "date": "2026-12-09",
+   "time": "2026-12-09T23:58:10Z",
+   "url": "https://www.trumpstruth.org/statuses/43920",
+   "text": "We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT",
+   "category": "claim",
+   "sentiment": -0.5,
+   "analysis": "The war is now \"in the process of winning,\" and troops stay because \"Iran can never have a Nuclear Weapon.\"",
+   "contradicts": [
+    9
+   ],
+   "contradictionReason": "Mar 20: \"Now that fight is Militarily WON.\" Dec 9: \"We’re in the process of winning the war with Iran.\""
   }
  ]
 }
