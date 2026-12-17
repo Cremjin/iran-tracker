@@ -1,11 +1,6 @@
 {
- "lastSuccess": "2026-12-15",
- "coveredThrough": "2026-12-13",
- "failures": [
-  {
-   "date": "2026-12-16",
-   "reason": "Feed stalled: newest item in trumpstruth.org feed is 2026-12-14T11:11Z; 0 items for 2026-12-15, 1 for 2026-12-14"
-  }
- ],
+ "lastSuccess": "2026-12-17",
+ "coveredThrough": "2026-12-16",
+ "failures": [],
  "alerted": false
 }
