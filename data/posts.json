@@ -72,7 +72,7 @@
  "clusters": [
   {
    "label": "Victory Counter",
-   "description": "Iran's navy and air force are \"gone\" on Mar 17, Apr 12, Jun 19, Jun 21, Aug 12 and Aug 19. The war is \"WON\" on Mar 20; Iran is dead on Mar 22 and again on Aug 31; the war will be won \"when we WIN\" on Sep 7; it is \"in the process of winning\" on Dec 9.",
+   "description": "Iran's navy and air force are \"gone\" on Mar 17, Apr 12, Jun 19, Jun 21, Aug 12 and Aug 19. The war is \"WON\" on Mar 20; Iran is dead on Mar 22 and again on Aug 31; the war will be won \"when we WIN\" on Sep 7; it is \"in the process of winning\" on Dec 9; Iran is \"losing badly\" and \"about to win the war\" is the forecast on Dec 21.",
    "posts": [
     6,
     9,
@@ -89,7 +89,9 @@
     182,
     183,
     188,
-    193
+    193,
+    195,
+    196
    ]
   },
   {
@@ -2495,6 +2497,44 @@
     9
    ],
    "contradictionReason": "Mar 20: \"Now that fight is Militarily WON.\" Dec 9: \"We’re in the process of winning the war with Iran.\""
+  },
+  {
+   "id": 194,
+   "date": "2026-12-21",
+   "time": "2026-12-21T04:40:20Z",
+   "url": "https://www.trumpstruth.org/statuses/44028",
+   "text": "Gulf oil exports hit pre-war levels, blunting Iran's Hormuz leverage amid effective U.S. blockade: https://justthenews.com/government/diplomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid",
+   "category": "neutral",
+   "sentiment": -0.2,
+   "analysis": "",
+   "contradicts": [],
+   "contradictionReason": ""
+  },
+  {
+   "id": 195,
+   "date": "2026-12-21",
+   "time": "2026-12-21T14:30:45Z",
+   "url": "https://www.trumpstruth.org/statuses/44030",
+   "text": "Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a “Hope Certificate” by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear. We will WIN regardless of the Democrat’s Obstruction. Iran will never have a Nuclear Weapon!!! President DONALD J. TRUMP",
+   "category": "claim",
+   "sentiment": -0.6,
+   "analysis": "Iran is \"losing badly and desperate to surrender, or make a deal,\" and the Democrats' defense-bill block \"will cost us time and lives.\" Still: \"We will WIN regardless.\"",
+   "contradicts": [],
+   "contradictionReason": ""
+  },
+  {
+   "id": 196,
+   "date": "2026-12-21",
+   "time": "2026-12-21T16:30:19Z",
+   "url": "https://www.trumpstruth.org/statuses/44031",
+   "text": "We’re about to win the war with Iran, and the Democrats want to stop all military funding. How does that work??? President DONALD J. TRUMP",
+   "category": "claim",
+   "sentiment": -0.5,
+   "analysis": "Two hours later, the forecast: \"We’re about to win the war with Iran.\"",
+   "contradicts": [
+    9
+   ],
+   "contradictionReason": "Mar 20: \"Now that fight is Militarily WON.\" Dec 21: \"We’re about to win the war with Iran.\""
   }
  ]
 }
