@@ -2550,6 +2550,18 @@
     196
    ],
    "contradictionReason": "Dec 21: \"We’re about to win the war with Iran.\" Dec 22: \"I won, in Venezuela and Iran.\""
+  },
+  {
+   "id": 198,
+   "date": "2026-12-27",
+   "time": "2026-12-27T18:21:01Z",
+   "url": "https://www.trumpstruth.org/statuses/44089",
+   "text": "Iran says that their Nuclear Activity is “stronger than before.” What is that all about? President DJT",
+   "category": "neutral",
+   "sentiment": -0.4,
+   "analysis": "Passes along Iran's claim that its Nuclear Activity is \"stronger than before\" and asks: \"What is that all about?\"",
+   "contradicts": [],
+   "contradictionReason": ""
   }
  ]
 }
