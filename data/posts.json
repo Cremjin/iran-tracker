@@ -2562,6 +2562,18 @@
    "analysis": "Passes along Iran's claim that its Nuclear Activity is \"stronger than before\" and asks: \"What is that all about?\"",
    "contradicts": [],
    "contradictionReason": ""
+  },
+  {
+   "id": 199,
+   "date": "2026-12-28",
+   "time": "2026-12-28T18:23:45Z",
+   "url": "https://www.trumpstruth.org/statuses/44111",
+   "text": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about something we're doing with respect to important United States Interests, in this case, 90 miles from our Border? Emmanuel should focus on the French Revolution, which seems to be taking place as we speak, not Cuba, where Cuban Americans, and Hispanics of all kinds, are dancing with joy in the streets of Miami — as they should be! The Cuban problem should have been taken care of by other Presidents years ago. Unlike Emmanuel, I take care of business, including helping Europe with Ukraine, and keeping the Strait of Hormuz OPEN, so that Europe, and many other parts of the World, continue to get more Oil than what was transported prior to the beginning of the War! President DONALD J. TRUMP",
+   "category": "claim",
+   "sentiment": 0.2,
+   "analysis": "In a post about Cuba and Macron, the Iran line: he is \"keeping the Strait of Hormuz OPEN,\" so Europe gets \"more Oil than what was transported prior to the beginning of the War!\"",
+   "contradicts": [],
+   "contradictionReason": ""
   }
  ]
 }
