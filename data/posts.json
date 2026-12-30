@@ -72,7 +72,7 @@
  "clusters": [
   {
    "label": "Victory Counter",
-   "description": "Iran's navy and air force are \"gone\" on Mar 17, Apr 12, Jun 19, Jun 21, Aug 12 and Aug 19. The war is \"WON\" on Mar 20; Iran is dead on Mar 22 and again on Aug 31; the war will be won \"when we WIN\" on Sep 7; it is \"in the process of winning\" on Dec 9; Iran is \"losing badly\" and \"about to win the war\" is the forecast on Dec 21; on Dec 22 it is won (\"I won, in Venezuela and Iran\") and \"very close to closing out Iran\" in the same post.",
+   "description": "Iran's navy and air force are \"gone\" on Mar 17, Apr 12, Jun 19, Jun 21, Aug 12 and Aug 19. The war is \"WON\" on Mar 20; Iran is dead on Mar 22 and again on Aug 31; the war will be won \"when we WIN\" on Sep 7; it is \"in the process of winning\" on Dec 9; Iran is \"losing badly\" and \"about to win the war\" is the forecast on Dec 21; on Dec 22 it is won (\"I won, in Venezuela and Iran\") and \"very close to closing out Iran\" in the same post; on Dec 29 it is \"on the one yard line.\"",
    "posts": [
     6,
     9,
@@ -92,7 +92,8 @@
     193,
     195,
     196,
-    197
+    197,
+    200
    ]
   },
   {
@@ -2574,6 +2575,20 @@
    "analysis": "In a post about Cuba and Macron, the Iran line: he is \"keeping the Strait of Hormuz OPEN,\" so Europe gets \"more Oil than what was transported prior to the beginning of the War!\"",
    "contradicts": [],
    "contradictionReason": ""
+  },
+  {
+   "id": 200,
+   "date": "2026-12-29",
+   "time": "2026-12-29T14:27:30Z",
+   "url": "https://www.trumpstruth.org/statuses/44117",
+   "text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats’ constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a “Hope Certificate” that will make a Deal impossible to get until that “hope” is GONE from their very evil minds. We are on the one yard line with Iran, their military is gone, their economy is gone, their oil is gone, their money is gone, their spirit is gone — The only thing that isn’t gone is Inflation, which is now at 301%. If there was even a minor sign of Unity between the Democrats and Republicans, that War would end, IMMEDIATELY! President DONALD J. TRUMP",
+   "category": "claim",
+   "sentiment": -0.6,
+   "analysis": "Iran is \"desperate to make a Deal\" but holding out on a Democrat \"Hope Certificate.\" Meanwhile: \"We are on the one yard line with Iran, their military is gone, their economy is gone, their oil is gone, their money is gone, their spirit is gone.\"",
+   "contradicts": [
+    197
+   ],
+   "contradictionReason": "Dec 22: \"I won, in Venezuela and Iran.\" Dec 29: \"We are on the one yard line with Iran.\""
   }
  ]
 }
