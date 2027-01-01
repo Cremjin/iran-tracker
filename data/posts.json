@@ -72,7 +72,7 @@
  "clusters": [
   {
    "label": "Victory Counter",
-   "description": "Iran's navy and air force are \"gone\" on Mar 17, Apr 12, Jun 19, Jun 21, Aug 12 and Aug 19. The war is \"WON\" on Mar 20; Iran is dead on Mar 22 and again on Aug 31; the war will be won \"when we WIN\" on Sep 7; it is \"in the process of winning\" on Dec 9; Iran is \"losing badly\" and \"about to win the war\" is the forecast on Dec 21; on Dec 22 it is won (\"I won, in Venezuela and Iran\") and \"very close to closing out Iran\" in the same post; on Dec 29 it is \"on the one yard line.\"",
+   "description": "Iran's navy and air force are \"gone\" on Mar 17, Apr 12, Jun 19, Jun 21, Aug 12 and Aug 19. The war is \"WON\" on Mar 20; Iran is dead on Mar 22 and again on Aug 31; the war will be won \"when we WIN\" on Sep 7; it is \"in the process of winning\" on Dec 9; Iran is \"losing badly\" and \"about to win the war\" is the forecast on Dec 21; on Dec 22 it is won (\"I won, in Venezuela and Iran\") and \"very close to closing out Iran\" in the same post; on Dec 29 it is \"on the one yard line.\"; on Dec 31, \"I’ve won the Wars in both Venezuela and Iran.\"",
    "posts": [
     6,
     9,
@@ -93,7 +93,8 @@
     195,
     196,
     197,
-    200
+    200,
+    201
    ]
   },
   {
@@ -2589,6 +2590,20 @@
     197
    ],
    "contradictionReason": "Dec 22: \"I won, in Venezuela and Iran.\" Dec 29: \"We are on the one yard line with Iran.\""
+  },
+  {
+   "id": 201,
+   "date": "2026-12-31",
+   "time": "2026-12-31T19:19:24Z",
+   "url": "https://www.trumpstruth.org/statuses/44134",
+   "text": "The story about me receiving “graphic war pornography” of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don’t I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such credibility that they can’t. It’s important for me to respond to these things, even though there should be no reason to do so. In referring to Iran, we’ve lost 18 people over a very long period of time, as opposed to hundreds of thousands of people being lost in other Wars, and I’ve won the Wars in both Venezuela and Iran. See chart attached. Don’t believe these people that have lost their prestige and relevance. They are a waste of time, and grasping at straws. These are made up stories, FICTION, and that’s not what MAGA is all about! President DONALD J. TRUMP",
+   "category": "claim",
+   "sentiment": -0.3,
+   "analysis": "Denies a \"graphic war pornography\" story as \"FAKE NEWS,\" then: \"we’ve lost 18 people over a very long period of time\" and \"I’ve won the Wars in both Venezuela and Iran.\"",
+   "contradicts": [
+    200
+   ],
+   "contradictionReason": "Dec 29: \"We are on the one yard line with Iran.\" Dec 31: \"I’ve won the Wars in both Venezuela and Iran.\""
   }
  ]
 }
